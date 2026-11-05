@@ -26,9 +26,9 @@ AI disclosure:
 |------|-----------|----------|
 | 2024-W45 | | Python |
 
-### Advent of Code - December
+### Advent of Code - Monthly
 
-| Day | ⭐ | ⭐⭐ | Language |
+| Month | ⭐ | ⭐⭐ | Language |
 |-----|---|----|----------|
 | 1 | | | Python |
 
