@@ -8,7 +8,6 @@
 #  [0, 0, 0],  [0, 0, 0]
 #]
 
-function buildMatrix(rows, cols) {
+def build_matrix(rows, cols):
 
-  return rows;
-}
+    return rows
